@@ -29,6 +29,12 @@ Watch the complete demonstration of the AI Career Path Finder application:
 
 The demo covers the application's main features, including resume-based career analysis, career recommendations, skill-gap analysis, target career exploration, and learning roadmaps.
 
+## Project Presentation
+
+View the project presentation for an overview of the application, its features, technologies, and implementation:
+
+[📊 View AI Career Path Finder – Project PPT](https://docs.google.com/presentation/d/1Yiv_TQL4i7mBY9dX9uMGSj6y3hlb9n8D/edit?usp=sharing&ouid=115302055133588236213&rtpof=true&sd=true)
+
 ## Features
 
 ### Resume-Based Career Analysis
