@@ -21,6 +21,14 @@ AI Career Path Finder helps users:
 - Discover skills that need improvement
 - Explore learning roadmaps for career development
 
+## Project Demo
+
+Watch the complete demonstration of the AI Career Path Finder application:
+
+[▶ Watch AI Career Path Finder – Demo Video](https://drive.google.com/file/d/1AT0xGhJDYm1fakCaNDRKIwdJrAp6mTUQ/view?usp=drive_link)
+
+The demo covers the application's main features, including resume-based career analysis, career recommendations, skill-gap analysis, target career exploration, and learning roadmaps.
+
 ## Features
 
 ### Resume-Based Career Analysis
